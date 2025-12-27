@@ -1,0 +1,354 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+#main-container {
+  width: 1440px;
+  margin: auto;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.frame1 {
+  background-color: #ff616f;
+  width: 100%;
+  min-height: 780px;
+  color: #ffffff;
+  position: relative;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1264px;
+  min-height: 52px;
+  padding: 30px 86px;
+
+  margin: auto;
+}
+.head {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+}
+.head p {
+  height: 34px;
+  font-family: "Protest Riot", sans-serif;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 100%;
+  color: #ffffff;
+}
+.pages {
+  display: flex;
+  gap: 2rem;
+}
+.pages a {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  text-decoration: none;
+  color: #ffffff;
+}
+.login-button button {
+  height: 45.51px;
+  border-radius: 8px;
+  padding: 8px 30px;
+  color: #ff616f;
+  border: none;
+  font-size: 20px;
+  line-height: 100%;
+}
+
+/* ------------Hero Section -------------*/
+.hero-section-left {
+  position: relative;
+}
+.hero-section-left p:nth-child(1) {
+  width: 778px;
+  height: 196px;
+  position: absolute;
+  top: 161.48px;
+  left: 85.69px;
+  font-weight: 600;
+  font-size: 65px;
+  line-height: 100%;
+}
+.hero-section-left p:nth-child(2) {
+  width: 390px;
+  height: 118px;
+  position: absolute;
+  top: 393.12px;
+  left: 87.69px;
+  font-weight: 600px;
+  line-height: 100%;
+  font-size: 39px;
+}
+.hero-section-left button:nth-child(3) {
+  width: 177.6px;
+  height: 42.07px;
+  position: absolute;
+  top: 567.11px;
+  left: 90px;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #ff616f;
+  border: none;
+}
+.hero-section-left button:nth-child(4) {
+  width: 92.26px;
+  height: 42.07px;
+  position: absolute;
+  top: 567.11px;
+  left: 284.69px;
+  border-radius: 8px;
+  border: 1px solid #ffffff;
+  background-color: #ff616f;
+  color: #ffffff;
+}
+.hero-section-right {
+  position: relative;
+  height: 538px;
+  width: 552.17px;
+}
+.hero-section-right img:nth-child(1) {
+  width: 90.61px;
+  height: 97.86px;
+  position: absolute;
+  top: 451.46px;
+  left: 835.37px;
+  transform: rotate(19.29deg);
+}
+.hero-section-right img:nth-child(2) {
+  max-height: 525px;
+  position: absolute;
+  top: 131.36px;
+  left: 913.62px;
+}
+.hero-section-right img:nth-child(3) {
+  width: 90.61px;
+  height: 97.86px;
+  position: absolute;
+  top: 117.95px;
+  left: 1271.32px;
+  transform: rotate(-4.6deg);
+}
+.border {
+  border: 1px solid;
+  width: 412.32px;
+  height: 525.25px;
+  position: absolute;
+  top: 131.36px;
+  left: 940.06px;
+  border-radius: 300px 300px 0px 0px;
+}
+.filter-bar {
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #ff616f;
+  position: absolute;
+  left: 43.3rem;
+  top: 42.5rem;
+  border-radius: 20px 0px 0px 0px;
+  width: 52%;
+  height: 13%;
+  padding: 20px;
+  font-size: 16px;
+}
+.bar1 {
+  background-color: white;
+}
+.bar1 p {
+}
+.box1 {
+  width: 155.41px;
+  height: 34.22px;
+
+  border: 1px solid;
+}
+.box1 img {
+  margin-left: 8rem;
+}
+
+.box2 {
+  width: 56.76px;
+  height: 34.22px;
+
+  border: 1px solid;
+}
+.box2 img {
+  margin-left: 2rem;
+}
+.to {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.to p {
+  font-weight: 400;
+  size: 16px;
+  line-height: 100%;
+  position: relative;
+  top: 10px;
+}
+.box3 {
+  width: 56.76px;
+  height: 34px;
+  position: relative;
+  top: 12px;
+
+  border: 1px solid;
+}
+.box3 img {
+  margin-left: 2rem;
+}
+
+.box4 {
+  width: 90.43px;
+  height: 34.22px;
+
+  border: 1px solid;
+}
+.box4 img {
+  margin-left: 4rem;
+}
+.bar5 p {
+  height: 24px;
+}
+.box5 {
+  width: 138.14px;
+  height: 34.22px;
+
+  border: 1px solid;
+}
+.box5 img {
+  margin-left: 7rem;
+}
+.find-button {
+  width: 150px;
+  height: 36px;
+  position: relative;
+  top: 10px;
+
+  border-radius: 6px;
+  background-color: #ff616f;
+  color: #ffffff;
+  border: none;
+}
+.frame2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ff616f;
+}
+.frame2-head{
+    margin-top:12rem ;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 100%;
+}
+.frame2-items{
+    display: flex;
+    gap:5rem;
+    margin-top: 5rem;
+}
+.frame2-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.frame2-item img{
+width: 118.72;
+height: 118.72px;
+
+}
+.frame2-item p {
+    width: 147px;
+    height: 54px;
+    text-align: center;
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5rem;
+}
+.about p:nth-child(1){
+    font-weight: 500;
+    font-size : 34px;
+    line-height: 100%;
+}
+.about p:nth-child(2){
+color: black;
+font-size: 42px;
+line-height: 100%;
+font-weight: 600;
+margin-top:2rem ;
+}
+.about p:nth-child(3){
+color:#A7A7A7;
+font-weight: 400;
+font-size: 18px;
+line-height:25px;
+width: 728px;
+margin-top: 2rem;
+}
+
+.about-items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    margin-top: 5rem;
+    padding-bottom: 15rem;
+}
+.about-item{
+    border: 1px solid #ff616f;
+    box-shadow: 0px 0px 2px  black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
+    width: 373.34px;
+    height: 311.08px;
+    border-radius: 25px;
+}
+.about-item p:nth-child(2){
+    font-weight: 500;
+    font-size: 39px;
+    line-height: 100%;
+    color: black;
+}
+
+.about-item p:nth-child(3){
+ font-weight: 500;
+ font-size: 25px;
+ line-height: 100%;
+ color: #B3B3B3;
+}
+
+.ads{
+    display:flex;
+    justify-content: center;
+    background-color:#FFEFF0 ;
+}
+.ads-center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.ads-center p{
+    width: 617px;
+    height: 120px;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 100%;
+}
